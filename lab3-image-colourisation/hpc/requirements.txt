@@ -1,0 +1,9 @@
+torch
+torchvision
+numpy
+matplotlib
+scikit-image
+Pillow
+fastapi
+uvicorn
+python-multipart
